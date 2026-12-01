@@ -1,0 +1,1483 @@
+{
+  "schema": 2,
+  "revision": 2026120101,
+  "publishedAt": "2026-12-01",
+  "cards": [
+    {
+      "id": "rakuten",
+      "name": "みずほ楽天カード",
+      "brand": "Visa",
+      "rate": 2,
+      "requires": [
+        "rakuten_exchange"
+      ],
+      "unit": 100,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.mizuhobank.co.jp/rakutencard/index.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "olive",
+      "name": "Olive（一般）",
+      "brand": "Visa",
+      "rate": 0.5,
+      "requires": [
+        "olive_credit"
+      ],
+      "unit": 200,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.smbc.co.jp/kojin/olive-account/merit/point_rate/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb",
+      "name": "JCB CARD W",
+      "brand": "JCB",
+      "rate": 1,
+      "requires": [
+        "jcb_value"
+      ],
+      "unit": 200,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "mufg",
+      "name": "三菱UFJカード",
+      "brand": "Visa",
+      "rate": 0.5,
+      "requires": [
+        "mufg_value"
+      ],
+      "unit": 1000,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.cr.mufg.jp/mufgcard/point/convenience_store/index.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "famima",
+      "name": "ファミマカード",
+      "brand": "JCB",
+      "rate": 1,
+      "requires": [
+        "famima_normal"
+      ],
+      "unit": 1,
+      "note": "対象取引の請求時割引。ファミリーマートは店舗別ルールを確認。",
+      "sourceUrl": "https://fcard.pocketcard.co.jp/service/discount.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "mercard",
+      "name": "メルカード",
+      "brand": "JCB",
+      "rate": 1,
+      "requires": [],
+      "unit": 100,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://help.jp.mercari.com/guide/articles/1304/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon Prime Mastercard",
+      "brand": "Mastercard",
+      "rate": 1,
+      "requires": [],
+      "unit": 100,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "paypay",
+      "name": "PayPayカード",
+      "brand": "Visa",
+      "rate": 1,
+      "requires": [
+        "paypay_eligible"
+      ],
+      "unit": 200,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.paypay-card.co.jp/service/000028.html",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "epos",
+      "name": "エポスカード",
+      "brand": "Visa",
+      "rate": 0.5,
+      "requires": [
+        "epos_value"
+      ],
+      "unit": 200,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.eposcard.co.jp/rule/rule_point.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "saison",
+      "name": "セゾンゴールド・アメックス",
+      "brand": "Amex",
+      "rate": 0.75,
+      "requires": [
+        "saison_value"
+      ],
+      "unit": 1000,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.saisoncard.co.jp/amex/content-about/returnrate/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "life",
+      "name": "ライフカード",
+      "brand": "Visa",
+      "rate": 0.5,
+      "requires": [
+        "life_value"
+      ],
+      "unit": 1000,
+      "note": "通常対象のショッピング。集計単位による概算。",
+      "sourceUrl": "https://www.lifecard.co.jp/point/save.html",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31"
+    }
+  ],
+  "rules": [
+    {
+      "id": "olive-0",
+      "card": "olive",
+      "merchant": "セブン-イレブン",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-1",
+      "card": "olive",
+      "merchant": "ローソン",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-2",
+      "card": "olive",
+      "merchant": "ミニストップ",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000,
+      "expires": "2027-01-31"
+    },
+    {
+      "id": "olive-3",
+      "card": "olive",
+      "merchant": "セイコーマート",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-4",
+      "card": "olive",
+      "merchant": "ポプラ",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-5",
+      "card": "olive",
+      "merchant": "マクドナルド",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-6",
+      "card": "olive",
+      "merchant": "モスバーガー",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-7",
+      "card": "olive",
+      "merchant": "ケンタッキー",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-8",
+      "card": "olive",
+      "merchant": "吉野家",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-9",
+      "card": "olive",
+      "merchant": "フレッシュネスバーガー",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-10",
+      "card": "olive",
+      "merchant": "サイゼリヤ",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-11",
+      "card": "olive",
+      "merchant": "ガスト",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-12",
+      "card": "olive",
+      "merchant": "バーミヤン",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-13",
+      "card": "olive",
+      "merchant": "しゃぶ葉",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-14",
+      "card": "olive",
+      "merchant": "ジョナサン",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-15",
+      "card": "olive",
+      "merchant": "夢庵",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-16",
+      "card": "olive",
+      "merchant": "すき家",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-17",
+      "card": "olive",
+      "merchant": "はま寿司",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-18",
+      "card": "olive",
+      "merchant": "ココス",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-19",
+      "card": "olive",
+      "merchant": "ドトール",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-20",
+      "card": "olive",
+      "merchant": "エクセルシオールカフェ",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "olive-21",
+      "card": "olive",
+      "merchant": "かっぱ寿司",
+      "rate": 8,
+      "method": "Oliveクレジット・スマホVisaタッチ（施設内等対象外あり）",
+      "requires": [
+        "olive_credit",
+        "olive_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    },
+    {
+      "id": "mufg-0",
+      "card": "mufg",
+      "merchant": "セブン-イレブン",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-1",
+      "card": "mufg",
+      "merchant": "ローソン",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-2",
+      "card": "mufg",
+      "merchant": "くら寿司",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-3",
+      "card": "mufg",
+      "merchant": "スシロー",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-4",
+      "card": "mufg",
+      "merchant": "松屋",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-5",
+      "card": "mufg",
+      "merchant": "松のや",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-6",
+      "card": "mufg",
+      "merchant": "マイカリー食堂",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-7",
+      "card": "mufg",
+      "merchant": "ゼッテリア",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-8",
+      "card": "mufg",
+      "merchant": "上島珈琲店",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-9",
+      "card": "mufg",
+      "merchant": "カフェ・ド・クリエ",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-10",
+      "card": "mufg",
+      "merchant": "サンリブ",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-11",
+      "card": "mufg",
+      "merchant": "オーケー",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-12",
+      "card": "mufg",
+      "merchant": "オオゼキ",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-13",
+      "card": "mufg",
+      "merchant": "東急ストア",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-14",
+      "card": "mufg",
+      "merchant": "東武ストア",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-15",
+      "card": "mufg",
+      "merchant": "肉のハナマサ",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-16",
+      "card": "mufg",
+      "merchant": "ジャパンミート",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-17",
+      "card": "mufg",
+      "merchant": "アカチャンホンポ",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-18",
+      "card": "mufg",
+      "merchant": "アオキスーパー",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-19",
+      "card": "mufg",
+      "merchant": "フードストアあおき",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-20",
+      "card": "mufg",
+      "merchant": "三和",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-21",
+      "card": "mufg",
+      "merchant": "フードワン",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-22",
+      "card": "mufg",
+      "merchant": "スーパー魚長",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-23",
+      "card": "mufg",
+      "merchant": "近商ストア",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-24",
+      "card": "mufg",
+      "merchant": "フィール",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "mufg-25",
+      "card": "mufg",
+      "merchant": "ヤマナカ",
+      "rate": 7,
+      "method": "対象店舗・対象決済（松屋系は券売機等）。16日〜翌15日の残枠を入力",
+      "requires": [
+        "mufg_value",
+        "mufg_eligible",
+        "store_accepts"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31",
+      "capGroup": "mufg7",
+      "cap": 50000,
+      "baseRate": 0.5,
+      "extraRate": 6.5,
+      "extraUnit": 5
+    },
+    {
+      "id": "famima3",
+      "card": "famima",
+      "merchant": "ファミリーマート",
+      "rate": 3,
+      "method": "カード現物・通常対象商品（たばこ等除外）",
+      "requires": [
+        "famima_physical"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://fcard.pocketcard.co.jp/service/discount.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "famima5",
+      "card": "famima",
+      "merchant": "ファミリーマート",
+      "rate": 5,
+      "method": "カード現物・ファミペイ連携・通常対象商品",
+      "requires": [
+        "famima_physical",
+        "famima_link"
+      ],
+      "unit": 1,
+      "sourceUrl": "https://fcard.pocketcard.co.jp/service/discount.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon-prime",
+      "card": "amazon",
+      "merchant": "Amazon",
+      "rate": 2,
+      "method": "Prime会員・通常商品",
+      "requires": [
+        "amazon_prime"
+      ],
+      "unit": 100,
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon-nonprime",
+      "card": "amazon",
+      "merchant": "Amazon",
+      "rate": 1.5,
+      "method": "通常商品（ふるさと納税等除外）",
+      "requires": [],
+      "unit": 100,
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon-c0",
+      "card": "amazon",
+      "merchant": "セブン-イレブン",
+      "rate": 1.5,
+      "method": "対象コンビニ・一部店舗除外",
+      "requires": [
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon-c1",
+      "card": "amazon",
+      "merchant": "ファミリーマート",
+      "rate": 1.5,
+      "method": "対象コンビニ・一部店舗除外",
+      "requires": [
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon-c2",
+      "card": "amazon",
+      "merchant": "ローソン",
+      "rate": 1.5,
+      "method": "対象コンビニ・一部店舗除外",
+      "requires": [
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "amazon-seven",
+      "card": "amazon",
+      "merchant": "セブン-イレブン",
+      "rate": 7,
+      "method": "Apple Pay Mastercardタッチ",
+      "requires": [
+        "amazon_tap",
+        "store_accepts"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb-2-0",
+      "card": "jcb",
+      "merchant": "Amazon",
+      "rate": 2,
+      "method": "J-POINTパートナー登録・対象決済",
+      "requires": [
+        "jcb_value",
+        "jcb_0"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb-2-1",
+      "card": "jcb",
+      "merchant": "セブン-イレブン",
+      "rate": 2,
+      "method": "J-POINTパートナー登録・対象決済",
+      "requires": [
+        "jcb_value",
+        "jcb_1"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb-2-2",
+      "card": "jcb",
+      "merchant": "Qoo10",
+      "rate": 2,
+      "method": "J-POINTパートナー登録・対象決済",
+      "requires": [
+        "jcb_value",
+        "jcb_2"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb-star",
+      "card": "jcb",
+      "merchant": "スターバックス",
+      "rate": 10.5,
+      "method": "ポイントアップ登録・対象オンラインチャージ",
+      "requires": [
+        "jcb_value",
+        "jcb_star"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb-mac",
+      "card": "jcb",
+      "merchant": "マクドナルド",
+      "rate": 10.5,
+      "method": "ポイントアップ登録・対象モバイルオーダー",
+      "requires": [
+        "jcb_value",
+        "jcb_mac"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "olive-gyoza-online",
+      "card": "olive",
+      "merchant": "餃子の王将",
+      "rate": 8,
+      "method": "対象の持ち帰りネット注文・指定オンライン決済を公式で確認",
+      "requires": [
+        "olive_credit",
+        "olive_gyoza"
+      ],
+      "unit": 200,
+      "sourceUrl": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+      "verified": false,
+      "verifiedAt": null,
+      "reviewBy": "2026-12-31",
+      "maxAmount": 10000
+    }
+  ],
+  "events": [
+    {
+      "id": "merc8",
+      "card": "mercard",
+      "name": "毎月8日ポイントアップ",
+      "days": [
+        8
+      ],
+      "extra": 8,
+      "cap": 300,
+      "entry": true,
+      "merchant": "*",
+      "method": "毎月エントリー・対象クレジット・開催月の2か月後末までに支払い完了",
+      "requires": [
+        "mercard_pay"
+      ],
+      "sourceUrl": "https://help.jp.mercari.com/guide/articles/1400/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "rak5",
+      "card": "rakuten",
+      "name": "楽天市場 5と0のつく日",
+      "days": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "merchant": "楽天市場",
+      "method": "当日エントリー・税抜基準・上限等は公式確認。カード還元と別枠のため自動加算なし",
+      "sourceUrl": "https://event.rakuten.co.jp/card/pointday/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "pay5",
+      "card": "paypay",
+      "name": "Yahoo!ショッピング 5のつく日",
+      "days": [
+        5,
+        15,
+        25
+      ],
+      "merchant": "Yahoo!ショッピング",
+      "method": "対象ストア・指定支払い・エントリー。+4%・期間限定ポイント、上限2,000円相当。自動加算なし",
+      "sourceUrl": "https://shopping.yahoo.co.jp/promotion/campaign/5day/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "saisonThu",
+      "card": "saison",
+      "name": "セゾンの木曜日",
+      "weekday": 4,
+      "merchant": "TOHOシネマズ",
+      "method": "対象クーポンで1,200円。通常鑑賞料金との差額は自動計算しない",
+      "sourceUrl": "https://www.saisoncard.co.jp/creditcard/benefits-service/saison-thursday/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "loft",
+      "card": "saison",
+      "name": "ロフト月末優待",
+      "lastFriWeekend": true,
+      "merchant": "ロフト",
+      "method": "対象の店頭商品・税抜1,000円以上で5%OFF。対象外商品あり。自動加算なし",
+      "sourceUrl": "https://www.saisoncard.co.jp/amex/content-services/0035/",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2026-12-31"
+    }
+  ],
+  "conditions": {
+    "rakuten_exchange": "みずほポイント1pt=1円相当で交換・通常還元対象",
+    "olive_credit": "Olive一般クレジットモード利用可",
+    "olive_tap": "Apple Pay Visaタッチ利用可・対象店舗",
+    "jcb_value": "J-POINTを1pt=1円で使う",
+    "mufg_value": "グローバルポイントを1pt=5円相当で交換",
+    "mufg_eligible": "対象店舗・指定決済を確認した",
+    "famima_physical": "ファミマカード現物で対象商品を決済",
+    "famima_link": "ファミペイ連携済み",
+    "amazon_prime": "Prime会員資格が有効",
+    "amazon_tap": "Apple Pay Mastercardタッチ利用可",
+    "jcb_0": "AmazonのJ-POINTパートナー登録・対象決済確認",
+    "jcb_1": "セブンのJ-POINTパートナー登録・対象決済確認",
+    "jcb_2": "Qoo10のJ-POINTパートナー登録・対象決済確認",
+    "jcb_star": "スタバの登録・オンラインチャージ条件確認",
+    "jcb_mac": "マクドナルドの登録・モバイルオーダー条件確認",
+    "paypay_eligible": "PayPayカードの本人確認等・基本1%条件確認",
+    "epos_value": "エポスポイントを1pt=1円で使う",
+    "saison_value": "永久不滅ポイントを1pt=5円相当で交換",
+    "mercard_pay": "8日優待の対象決済・支払期限を満たす",
+    "famima_normal": "ファミリーマート以外の対象決済で1%請求時割引を利用する",
+    "life_value": "1ポイントを5円相当で交換することを確認",
+    "store_accepts": "対象店舗で対象決済が利用できることを確認",
+    "olive_gyoza": "餃子の王将の対象モバイルオーダー決済を確認"
+  },
+  "sources": {
+    "rakuten": "https://www.mizuhobank.co.jp/rakutencard/index.html",
+    "olive": "https://www.smbc.co.jp/kojin/olive-account/merit/point_rate/",
+    "olive_shop": "https://www.smbc-card.com/mem/cardinfo/23/cardinfo9001629.jsp",
+    "jcb": "https://www.jcb.co.jp/promotion/tstosab/w2.html",
+    "mufg": "https://www.cr.mufg.jp/mufgcard/point/convenience_store/index.html",
+    "mufg_shop": "https://faq.cr.mufg.jp/mufgcard/detail?id=4269",
+    "mufg_cap": "https://faq.cr.mufg.jp/mufgcard/detail?id=4318",
+    "famima": "https://fcard.pocketcard.co.jp/service/discount.html",
+    "mercard": "https://help.jp.mercari.com/guide/articles/1232/",
+    "merc8": "https://help.jp.mercari.com/guide/articles/1400/",
+    "amazon": "https://faq-mem.smbc-card.com/--69969b98a0b07d386423736f",
+    "paypay": "https://www.paypay-card.co.jp/service/000028.html",
+    "epos": "https://www.eposcard.co.jp/rule/rule_point.html",
+    "saison": "https://www.saisoncard.co.jp/amex/content-about/returnrate/",
+    "life": "https://www.lifecard.co.jp/point/save.html",
+    "rak5": "https://event.rakuten.co.jp/card/pointday/",
+    "pay5": "https://shopping.yahoo.co.jp/promotion/campaign/5day/",
+    "saisonThu": "https://www.saisoncard.co.jp/creditcard/benefits-service/saison-thursday/",
+    "loft": "https://www.saisoncard.co.jp/amex/content-services/0035/"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "revision": 2026120101,
+  "publishedAt": "2026-12-01",
+  "campaigns": [
+    {
+      "card": "jcb",
+      "joinStart": "2026-04-01",
+      "months": 2,
+      "day": 15,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2027-01-31",
+      "stackGroup": "jcb-signup-202604",
+      "rounding": "cumulative-floor",
+      "requires": [
+        "eligibility",
+        "login",
+        "settlement"
+      ],
+      "normalStack": true,
+      "id": "jcb-smartphone-2604",
+      "name": "スマホ決済20%キャッシュバック",
+      "joinEnd": null,
+      "rateBps": 2000,
+      "cap": 12000,
+      "unit": "yen",
+      "methods": [
+        "apple_pay_store",
+        "google_pay_store",
+        "samsung_wallet_store",
+        "myjcb_pay_store"
+      ],
+      "merchants": [],
+      "registered": false,
+      "baseRules": [],
+      "sourceUrl": "https://www.jcb.co.jp/campaign/sp_20cb_2604/index.html",
+      "note": "国内の対象スマホ店頭決済（QUICPayを含む）。現物カード・オンラインApple Pay等・チャージ・ギフトカード・対象外商品は除外。売上情報が期限内に到着する必要あり。付与時に口座設定・カード保有が必要。",
+      "stackWith": []
+    },
+    {
+      "card": "jcb",
+      "joinStart": "2026-04-01",
+      "months": 2,
+      "day": 15,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2027-01-31",
+      "stackGroup": "jcb-signup-202604",
+      "rounding": "cumulative-floor",
+      "requires": [
+        "eligibility",
+        "login",
+        "settlement"
+      ],
+      "normalStack": true,
+      "id": "jcb-partner-2604",
+      "name": "対象優待店 入会ボーナス10%",
+      "joinEnd": "2026-12-02",
+      "rateBps": 1000,
+      "cap": 8000,
+      "unit": "point",
+      "methods": [
+        "partner_verified",
+        "mobile_order",
+        "delivery"
+      ],
+      "merchants": [
+        {
+          "name": "マクドナルド",
+          "methods": [
+            "mobile_order",
+            "delivery"
+          ]
+        },
+        {
+          "name": "吉野家",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "ガスト",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "バーミヤン",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "ジョナサン",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "サンマルクカフェ",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "ドミノピザ",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "Qoo10",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "App Store",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "ジハンピ",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "Google Play",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "Uber Eats",
+          "methods": [
+            "partner_verified"
+          ]
+        },
+        {
+          "name": "コミックシーモア",
+          "methods": [
+            "partner_verified"
+          ]
+        }
+      ],
+      "registered": true,
+      "baseRules": [
+        {
+          "id": "jcb-mac",
+          "methods": [
+            "mobile_order",
+            "delivery"
+          ]
+        },
+        {
+          "id": "jcb-2-2",
+          "methods": [
+            "partner_verified"
+          ]
+        }
+      ],
+      "sourceUrl": "https://www.jcb.co.jp/campaign/jpartner2604/",
+      "note": "店舗ごとの事前ポイントアップ登録・対象決済が必要。マクドナルドはモバイルオーダー／マックデリバリーのみ。すかいらーくアプリのテーブル決済・対象外店舗を除外。他キャンペーンと重複できない場合あり。売上到着期限・付与時保有に注意。",
+      "stackWith": []
+    }
+  ]
+}

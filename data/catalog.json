@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "revision": 2026120102,
+  "revision": 2026120103,
   "publishedAt": "2026-12-01",
   "cards": [
     {
@@ -1432,6 +1432,38 @@
       "verified": true,
       "verifiedAt": "2026-12-01",
       "reviewBy": "2026-12-31"
+    },
+    {
+      "id": "jcb-sp20-deadline-202611",
+      "card": "jcb",
+      "name": "JCBカード W スマホ決済20%キャッシュバック利用期限（11月入会）",
+      "merchant": "*",
+      "start": "2027-01-15",
+      "expires": "2027-01-15",
+      "method": "2026年11月入会者の利用期限。対象スマホ決済の累計20%・上限12,000円（対象利用6万円）。MyJCBアプリへ期限までにログイン。国内の対象スマホ決済のみ。現物タッチ等は対象外。入会資格・対象外決済・進呈条件は公式を確認。通常還元との自動合算なし。",
+      "requires": [
+        "jcb_sp20_202611"
+      ],
+      "sourceUrl": "https://www.jcb.co.jp/campaign/sp_20cb_2604/index.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2027-01-15"
+    },
+    {
+      "id": "jcb-partner20-deadline-202611",
+      "card": "jcb",
+      "name": "JCBカード W 対象優待店 最大20%還元 利用期限（11月入会）",
+      "merchant": "*",
+      "start": "2027-01-15",
+      "expires": "2027-01-15",
+      "method": "新規入会受付は2026年12月2日まで。11月入会者は2027年1月15日までにMyJCBログイン・対象店の事前登録と利用。通常の優待店還元最大10%に加え10%（上限8,000pt・累計対象利用8万円）。対象店：マクドナルド（モバイルオーダー・マックデリバリー）、吉野家、ガスト、バーミヤン、ジョナサン、サンマルクカフェ、ドミノピザ、Qoo10、App Store、ジハンピ、Google Play、Uber Eats、コミックシーモア。すかいらーくアプリのテーブル決済等対象外。売上到着期限・入会資格に注意。2027年3月頃進呈予定。他特典との重複不可の場合あり。自動合算なし。",
+      "requires": [
+        "jcb_partner20_202611"
+      ],
+      "sourceUrl": "https://www.jcb.co.jp/campaign/jpartner2604/index.html",
+      "verified": true,
+      "verifiedAt": "2026-12-01",
+      "reviewBy": "2027-01-15"
     }
   ],
   "conditions": {
@@ -1457,7 +1489,9 @@
     "famima_normal": "ファミリーマート以外の対象決済で1%請求時割引を利用する",
     "life_value": "1ポイントを5円相当で交換することを確認",
     "store_accepts": "対象店舗で対象決済が利用できることを確認",
-    "olive_gyoza": "餃子の王将の対象モバイルオーダー決済を確認"
+    "olive_gyoza": "餃子の王将の対象モバイルオーダー決済を確認",
+    "jcb_sp20_202611": "2026年11月入会・対象資格・MyJCBログイン・対象決済・累計利用額を確認",
+    "jcb_partner20_202611": "2026年11月入会・対象資格・MyJCBログイン・対象店の事前ポイントアップ登録・対象利用額を確認"
   },
   "sources": {
     "rakuten": "https://www.mizuhobank.co.jp/rakutencard/index.html",
@@ -1478,6 +1512,8 @@
     "rak5": "https://event.rakuten.co.jp/card/pointday/",
     "pay5": "https://shopping.yahoo.co.jp/promotion/campaign/5day/",
     "saisonThu": "https://www.saisoncard.co.jp/creditcard/benefits-service/saison-thursday/",
-    "loft": "https://www.saisoncard.co.jp/amex/content-services/0035/"
+    "loft": "https://www.saisoncard.co.jp/amex/content-services/0035/",
+    "jcb_sp20": "https://www.jcb.co.jp/campaign/sp_20cb_2604/index.html",
+    "jcb_partner20": "https://www.jcb.co.jp/campaign/jpartner2604/index.html"
   }
 }
